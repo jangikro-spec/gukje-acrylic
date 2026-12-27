@@ -89,6 +89,7 @@ footer{padding:24px 0 10px;color:#888;font-size:13px;text-align:center}
 .sticky-call a{flex:1;text-align:center;padding:14px 10px;border-radius:12px;font-weight:800;font-size:16px;min-height:48px;display:flex;align-items:center;justify-content:center}
 .sticky-call .call{background:#0f2a3d;color:#fff}
 .sticky-call .map{background:#f1f5f9;color:#0f2a3d}
+.sticky-call .kakao{background:#FEE500;color:#3c1e1e}
 @media(max-width:640px){
 .hero{padding:44px 0 32px;min-height:380px;background-position:center 35%}
 section{padding:36px 0}
@@ -192,7 +193,7 @@ section{padding:36px 0}
 </div></section>
 
 <footer>© 포항 국제아크릴 · GUKJE ACRYLIC · 대표: 장형욱 · 장익노 · 본점: 경북 포항시 북구 용당로 59 · 054-273-1237 · k2731237@naver.com</footer>
-<nav class="sticky-call"><a class="call" href="tel:0542731237">📞 전화 문의</a><a class="map" href="https://map.naver.com/p/search/경북 포항시 북구 용당로 59" target="_blank" rel="noopener">📍 오시는 길</a></nav>
+<nav class="sticky-call"><a class="call" href="tel:0542731237">📞 전화 문의</a><a class="kakao" href="https://pf.kakao.com/_YOUR_CHANNEL_ID/chat" target="_blank" rel="noopener">💬 카톡 문의</a><a class="map" href="https://map.naver.com/p/search/경북 포항시 북구 용당로 59" target="_blank" rel="noopener">📍 오시는 길</a></nav>
 <script>
 let bi=0;const track=document.getElementById('bannerTrack');const dots=document.querySelectorAll('#bannerDots button');
 function showBanner(i){bi=(i+6)%6;track.style.transform='translateX(-'+(bi*100)+'%)';dots.forEach((d,idx)=>d.classList.toggle('on',idx===bi));}
